@@ -68,6 +68,6 @@ UemiAIP是一款专为Windows平台设计的一站式AI开发平台，基于C++ 
 ![输入图片说明](images/modelapi2.png)
 
 #### 联系我们
-官网：https://www.uemiai.com
+企业网站：https://www.uemiai.com
 
 文档中心：https://docs.uemiai.com（含操作手册、API参考）
